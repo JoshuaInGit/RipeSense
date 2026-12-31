@@ -1,0 +1,44 @@
+group 'io.github.edufolly.flutterbluetoothserial'
+version '1.0-SNAPSHOT'
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()      // jcenter() is shutdown, use mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.4.2'   // was 4.1.0
+    }
+}
+
+rootProject.allprojects {
+    repositories {
+        google()
+        mavenCentral()      // jcenter() is shutdown, use mavenCentral()
+    }
+}
+
+apply plugin: 'com.android.library'
+
+android {
+    namespace "com.JoshuaInGit.flutter_bluetooth_serial"
+    compileSdkVersion 36
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    defaultConfig {
+        minSdkVersion 21
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    lintOptions {
+        disable 'InvalidPackage'
+    }
+    dependencies {
+        implementation 'androidx.appcompat:appcompat:1.6.1'
+    }
+    buildToolsVersion '34.0.0'   // was 30.0.3
+}
+
+dependencies {
+}

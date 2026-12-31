@@ -1,0 +1,11 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - _removed_screens/**
+    - flutter_bluetooth_serial/**
+    - build/**
+
+linter:
+  rules:
+    file_names: false
